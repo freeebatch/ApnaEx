@@ -15,7 +15,7 @@ BOT_TEXT = "Downloader 10"
 OWNER_ID = int(os.environ.get("OWNER_ID", "6068484771"))
 # ------------------------------------------------
 # //LOG CHANNEL ID 
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002710100597"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1003886733144"))
 
 # //FORCE_CHANNEL_ID
 CHANNEL_ID2 = int(os.environ.get("CHANNEL_ID2", "-1003432021472")) 
