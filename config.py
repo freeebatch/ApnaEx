@@ -3,36 +3,36 @@ from os import getenv
 
 
 # ------------------------------------------------
-API_ID = int(os.environ.get("API_ID", "15964777"))
+API_ID = int(os.environ.get("API_ID", "35469877"))
 # ------------------------------------------------
-API_HASH = os.environ.get("API_HASH","ef448f85b780cdf26f8ffe390a5d8262")
+API_HASH = os.environ.get("API_HASH","b2e52c0088c25d14014fce3a36a2c141")
 # ------------------------------------------------
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 # ------------------------------------------------
-BOT_USERNAME = os.environ.get("BOT_USERNAME", "@Txtdownloaderbyanu_bot")
+BOT_USERNAME = os.environ.get("BOT_USERNAME", "@Saverestrictedcontentjs_bot")
 BOT_TEXT = "Downloader 10"
 # ------------------------------------------------
-OWNER_ID = int(os.environ.get("OWNER_ID", "1671836568"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "6068484771"))
 # ------------------------------------------------
 # //LOG CHANNEL ID 
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002710100597"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1003886733144"))
 
 # //FORCE_CHANNEL_ID
-CHANNEL_ID2 = int(os.environ.get("CHANNEL_ID2", "-1002898482058")) 
+CHANNEL_ID2 = int(os.environ.get("CHANNEL_ID2", "-1003432021472")) 
 # ------------------------------------------------
-MONGO_URL = os.environ.get("MONGO_URL", "mongodb+srv://besib69802:YMOfgvnyjbRgW5qt@cluster0.yzzu2gn.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+MONGO_URL = os.environ.get("MONGO_URL", "mongodb+srv://<jasu>:<1861393766>@cluster0.3jgaoyj.mongodb.net/?appName=Cluster0")
 # -----------------------------------------------
-PREMIUM_LOGS = int(os.environ.get("PREMIUM_LOGS", "-1002710100597"))
+PREMIUM_LOGS = int(os.environ.get("PREMIUM_LOGS", "-1003721108840"))
 # -----------------------------------------------
-join = '<a href="https://t.me/+MgPgCAPUOVU2Yjhl">✳️ JOIN BACKUP</a>'
+join = '<a href="https://t.me/jsl18613937i">✳️ JOIN BACKUP</a>'
 # -----------------------------------------------
-UNSPLASH_ACCESS_KEY = 'RabDRmuXXBobanmwwbvpP5LwoG4J8ox34y5Sstz-9jk'
+UNSPLASH_ACCESS_KEY = 'YRYB4zuvHh7Aj8c5bB3D_i96AFjBm2USyAAUVVHGHgY'
 # -----------------------------------------------
 UNSPLASH_QUERY = 'animal baby'
 # -----------------------------------------------
-ADMIN_BOT_USERNAME = "UGxPRO" #without @
+ADMIN_BOT_USERNAME = "Battle×JS" #without @
 
-THUMB_URL = os.environ.get("THUMB_URL", "https://josephscollege.ac.in/wp-content/uploads/2022/04/1.jpg")
+THUMB_URL = os.environ.get("THUMB_URL", "https://www.image2url.com/r2/default/images/1776820596722-b302948b-26f9-420f-b6d4-d551c68fd7a7.png")
 
 
 
